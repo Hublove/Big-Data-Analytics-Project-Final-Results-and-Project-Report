@@ -26,15 +26,6 @@ Run in order. Each builds on the outputs of the previous.
 3. **`03_data_analysis.ipynb`** — Correlation heatmaps, time-series with crisis overlays (2008 financial crisis, COVID-19), regional and income-group comparisons, demographic breakdowns.
 4. **`04_model_evaluation.ipynb`** — Linear Regression (baseline), Random Forest, and Gradient Boosting evaluated via `TimeSeriesSplit` cross-validation; global and regional sub-models; feature-importance analysis.
 
-## Key Findings
-
-- Europe shows the highest suicide rates; males are markedly higher than females across all regions.
-- A visible disruption in the long-term downward trend appears around the 2008 financial crisis.
-- High-income nations show higher median rates than low- and middle-income nations (the "Protective Paradox").
-- **Gradient Boosting** performs best on held-out folds: R² ≈ 0.61, MAE ≈ 1.75, RMSE ≈ 2.93.
-- The regional sub-model for Central & South America is especially strong: R² = 0.94, MAE = 1.29.
-- Economic lagged features rank among the most important predictors, supporting a delayed-impact hypothesis.
-
 ## Requirements
 
 - Python 3.x
@@ -53,17 +44,3 @@ jupyter notebook
 ```
 
 Open and execute the notebooks in order (`01` → `04`).
-
-## Repository Structure
-
-```
-.
-├── 01_data_description.ipynb
-├── 02_data_preparation.ipynb
-├── 03_data_analysis.ipynb
-├── 04_model_evaluation.ipynb
-├── age_std_suicide_rates_1990-2022.csv
-├── age_std_suicide_rates_cleaned.csv
-├── suicide_rates_1990-2022.csv
-└── suicide_rates_cleaned.csv
-```
